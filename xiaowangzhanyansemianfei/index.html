@@ -1,0 +1,935 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>小网站颜色免费直播_小网站颜色免费直播平台_高清免费直播网站</title>
+<meta name="description" content="小网站颜色免费直播，聚合高清免费直播频道、小网站颜色直播入口与热门主播，提供稳定流畅的免费直播观看体验与频道导航。">
+<meta name="keywords" content="小网站颜色免费直播,免费直播网站,高清免费直播,直播频道导航">
+<meta name="theme-color" content="#1b2a4a">
+<link rel="canonical" href="https://www.xiaowangzhan-color.com/">
+<meta property="og:title" content="小网站颜色免费直播_小网站颜色免费直播平台_高清免费直播网站">
+<meta property="og:description" content="小网站颜色免费直播，聚合高清免费直播频道、小网站颜色直播入口与热门主播，提供稳定流畅的免费直播观看体验。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --navy:#16233d;
+  --navy-2:#1f3157;
+  --indigo:#3b4fa8;
+  --violet:#6c5ce7;
+  --coral:#ff6b5e;
+  --amber:#f7b731;
+  --mint:#17c3a2;
+  --ink:#1a1f2b;
+  --ink-2:#3a4356;
+  --muted:#6b7488;
+  --line:#e3e7f0;
+  --bg:#f6f7fb;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(22,35,61,.08);
+  --shadow-lg:0 18px 50px rgba(22,35,61,.14);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer}
+.container{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 1.1rem}
+:focus-visible{outline:3px solid var(--violet);outline-offset:2px;border-radius:6px}
+
+/* ===== Header ===== */
+header.site-head{
+  position:sticky;top:0;z-index:60;
+  background:rgba(22,35,61,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid rgba(255,255,255,.08);
+}
+.head-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:64px}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  color:#fff;font-weight:800;font-size:1.05rem;letter-spacing:.5px;
+}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;flex:none;
+  background:linear-gradient(135deg,var(--violet),var(--coral) 55%,var(--amber));
+  display:grid;place-items:center;color:#fff;font-size:.95rem;font-weight:900;
+  box-shadow:0 6px 18px rgba(108,92,231,.45);
+}
+.nav-toggle{
+  display:none;background:transparent;border:1px solid rgba(255,255,255,.25);
+  color:#fff;border-radius:10px;padding:.4rem .7rem;font-size:1rem;
+}
+nav.main-nav ul{display:flex;gap:.3rem;list-style:none;margin:0;padding:0}
+nav.main-nav a{
+  display:block;padding:.5rem .75rem;color:#cfd8ea;border-radius:9px;font-size:.94rem;
+  transition:background .22s,color .22s;
+}
+nav.main-nav a:hover,nav.main-nav a.is-active{background:rgba(255,255,255,.12);color:#fff}
+
+/* ===== Hero ===== */
+.hero{
+  position:relative;overflow:hidden;color:#fff;
+  background:
+    radial-gradient(900px 420px at 12% -10%,rgba(108,92,231,.65),transparent 60%),
+    radial-gradient(800px 420px at 92% 8%,rgba(255,107,94,.5),transparent 62%),
+    radial-gradient(700px 400px at 50% 120%,rgba(23,195,162,.42),transparent 60%),
+    linear-gradient(160deg,#16233d,#1f3157 55%,#2a2f6b);
+  padding:3.4rem 0 3.8rem;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background-image:radial-gradient(rgba(255,255,255,.07) 1px,transparent 1px);
+  background-size:22px 22px;opacity:.6;
+}
+.hero-inner{position:relative;z-index:1;display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.45rem;font-size:.8rem;letter-spacing:1.2px;
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.2);
+  padding:.3rem .8rem;border-radius:999px;color:#e7ecff;margin-bottom:1rem;
+}
+.hero h1{font-size:clamp(1.65rem,4vw,2.5rem);line-height:1.35;margin:0 0 .9rem;font-weight:800}
+.hero h1 em{font-style:normal;color:var(--amber)}
+.hero p.lead{margin:0 0 1.5rem;color:#d3dcf2;font-size:1.02rem;max-width:38rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-bottom:1.6rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;border:none;border-radius:12px;
+  padding:.78rem 1.4rem;font-size:.95rem;font-weight:700;transition:transform .2s,box-shadow .2s,background .2s;
+}
+.btn-primary{background:linear-gradient(135deg,var(--coral),#ff8a5c);color:#fff;box-shadow:0 10px 26px rgba(255,107,94,.4)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 16px 32px rgba(255,107,94,.5)}
+.btn-ghost{background:rgba(255,255,255,.14);color:#fff;border:1px solid rgba(255,255,255,.3)}
+.btn-ghost:hover{background:rgba(255,255,255,.24);transform:translateY(-2px)}
+.hero-stats{display:flex;gap:1.9rem;flex-wrap:wrap;border-top:1px solid rgba(255,255,255,.16);padding-top:1.2rem}
+.hero-stats b{display:block;font-size:1.45rem;color:var(--amber);line-height:1.2}
+.hero-stats span{font-size:.82rem;color:#b9c5e0}
+.hero-card{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);
+  border-radius:22px;padding:1.1rem;backdrop-filter:blur(6px);box-shadow:var(--shadow-lg);
+}
+.hero-card .screen{
+  border-radius:16px;overflow:hidden;position:relative;aspect-ratio:16/10;background:#0e1626;
+}
+.hero-card .screen img{width:100%;height:100%;object-fit:cover}
+.live-badge{
+  position:absolute;left:.7rem;top:.7rem;background:#e8352a;color:#fff;font-size:.72rem;
+  font-weight:800;letter-spacing:.6px;padding:.2rem .6rem;border-radius:999px;display:flex;align-items:center;gap:.32rem;
+}
+.live-badge i{width:.42rem;height:.42rem;background:#fff;border-radius:50%;animation:pulse 1.4s infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.25}}
+.hero-card .meta{padding:.85rem .3rem .25rem;color:#fff}
+.hero-card .meta strong{display:block;font-size:1rem}
+.hero-card .meta small{color:#b9c5e0}
+
+/* ===== Section basics ===== */
+section{padding:3.4rem 0}
+.sec-head{max-width:56rem;margin-bottom:1.9rem}
+.sec-kicker{
+  color:var(--violet);font-weight:800;font-size:.82rem;letter-spacing:1.6px;
+  text-transform:uppercase;display:inline-block;margin-bottom:.5rem;
+}
+.sec-head h2{font-size:clamp(1.35rem,2.8vw,1.95rem);margin:0 0 .7rem;line-height:1.4}
+.sec-head p{margin:0;color:var(--muted)}
+.sec-alt{background:#fff}
+
+/* ===== Grids ===== */
+.grid{display:grid;gap:1.15rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s,border-color .25s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg);border-color:#cfd6ea}
+.card .thumb{position:relative;aspect-ratio:16/10;background:#eef1f8;overflow:hidden}
+.card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .thumb img{transform:scale(1.06)}
+.card .tagline{
+  position:absolute;left:.65rem;top:.65rem;font-size:.72rem;font-weight:800;color:#fff;
+  padding:.2rem .55rem;border-radius:999px;background:rgba(22,35,61,.72);backdrop-filter:blur(4px);
+}
+.card-body{padding:1rem 1.05rem 1.15rem;display:flex;flex-direction:column;gap:.45rem;flex:1}
+.card-body h3{margin:0;font-size:1.02rem;line-height:1.5}
+.card-body p{margin:0;color:var(--muted);font-size:.9rem;line-height:1.7}
+.card-foot{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:.5rem;padding-top:.7rem;border-top:1px dashed var(--line)}
+.card-foot .stat{font-size:.8rem;color:var(--muted);display:flex;align-items:center;gap:.3rem}
+
+.act-btn{
+  background:#f2f4fa;border:1px solid var(--line);border-radius:999px;color:var(--ink-2);
+  font-size:.78rem;font-weight:700;padding:.32rem .7rem;display:inline-flex;align-items:center;gap:.32rem;
+  transition:background .22s,color .22s,border-color .22s,transform .2s;
+}
+.act-btn:hover{background:#e9edf8;border-color:#c8d1e8}
+.act-btn.is-on{background:var(--coral);border-color:var(--coral);color:#fff}
+.act-btn.is-fav{background:var(--amber);border-color:var(--amber);color:#402c00}
+
+/* ===== Filter bar ===== */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.6rem}
+.search-wrap{position:relative;flex:1 1 240px;min-width:200px}
+.search-wrap input{
+  width:100%;padding:.72rem 1rem .72rem 2.4rem;border-radius:12px;border:1px solid var(--line);
+  background:#fff;font-size:.94rem;color:var(--ink);box-shadow:var(--shadow);
+}
+.search-wrap input::placeholder{color:#98a1b5}
+.search-wrap .ico{position:absolute;left:.85rem;top:50%;transform:translateY(-50%);color:#98a1b5;font-size:.95rem}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.42rem .95rem;
+  font-size:.86rem;font-weight:600;color:var(--ink-2);transition:all .22s;
+}
+.chip:hover{border-color:var(--violet);color:var(--violet)}
+.chip.is-active{background:linear-gradient(135deg,var(--violet),#8a7cf0);border-color:transparent;color:#fff;box-shadow:0 8px 20px rgba(108,92,231,.32)}
+.empty-tip{display:none;padding:1.6rem;text-align:center;color:var(--muted);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+.empty-tip.show{display:block}
+
+/* ===== Feature list ===== */
+.feature-list{display:grid;grid-template-columns:repeat(3,1fr);gap:1.15rem}
+.feature{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;
+  box-shadow:var(--shadow);transition:transform .25s,border-color .25s;
+}
+.feature:hover{transform:translateY(-4px);border-color:#cfd6ea}
+.feature .f-ico{
+  width:46px;height:46px;border-radius:13px;display:grid;place-items:center;font-size:1.2rem;margin-bottom:.85rem;
+  background:linear-gradient(135deg,rgba(108,92,231,.15),rgba(255,107,94,.16));color:var(--violet);
+}
+.feature h3{margin:0 0 .5rem;font-size:1.05rem}
+.feature p{margin:0;color:var(--muted);font-size:.92rem}
+
+/* ===== Timeline / news ===== */
+.news-list{display:grid;gap:1rem}
+.news-item{
+  background:#fff;border:1px solid var(--line);border-left:4px solid var(--violet);
+  border-radius:14px;padding:1.1rem 1.25rem;box-shadow:var(--shadow);
+  display:grid;grid-template-columns:auto 1fr auto;gap:1rem;align-items:start;
+  transition:transform .22s,border-color .22s;
+}
+.news-item:hover{transform:translateX(4px);border-left-color:var(--coral)}
+.news-date{font-size:.8rem;color:var(--muted);white-space:nowrap;font-variant-numeric:tabular-nums}
+.news-item h3{margin:0 0 .3rem;font-size:1.02rem}
+.news-item p{margin:0;color:var(--muted);font-size:.9rem}
+.news-item .news-tag{font-size:.74rem;font-weight:800;color:var(--violet);background:rgba(108,92,231,.1);padding:.18rem .55rem;border-radius:999px;white-space:nowrap}
+
+/* ===== FAQ ===== */
+.faq-list{display:grid;gap:.75rem;max-width:56rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:var(--shadow)}
+.faq-q{
+  width:100%;background:transparent;border:none;text-align:left;padding:1.05rem 1.25rem;
+  font-size:.99rem;font-weight:700;color:var(--ink);display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{color:var(--violet)}
+.faq-q .sign{flex:none;width:24px;height:24px;border-radius:8px;background:#f2f4fa;display:grid;place-items:center;color:var(--violet);font-weight:800;transition:transform .25s,background .25s}
+.faq-item.open .faq-q .sign{transform:rotate(45deg);background:var(--violet);color:#fff}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease;padding:0 1.25rem}
+.faq-a p{margin:0 0 1.1rem;color:var(--muted);font-size:.93rem}
+.faq-item.open .faq-a{max-height:320px}
+
+/* ===== CTA band ===== */
+.cta-band{
+  background:linear-gradient(135deg,#1b2a4a,#2d2f74 60%,#4a2f6b);
+  color:#fff;border-radius:22px;padding:2.4rem 2rem;position:relative;overflow:hidden;
+  display:grid;grid-template-columns:1.2fr auto;gap:1.6rem;align-items:center;
+}
+.cta-band::before{
+  content:"";position:absolute;width:320px;height:320px;border-radius:50%;right:-90px;top:-120px;
+  background:radial-gradient(circle,rgba(255,107,94,.55),transparent 65%);
+}
+.cta-band h2{margin:0 0 .6rem;font-size:clamp(1.25rem,2.6vw,1.7rem);position:relative}
+.cta-band p{margin:0;color:#cdd6ee;position:relative;max-width:44rem}
+.cta-band .btn{position:relative}
+
+/* ===== Footer ===== */
+footer.site-foot{background:#101a2e;color:#aab5cc;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+.foot-grid h3{color:#fff;font-size:.98rem;margin:0 0 .85rem}
+.foot-grid ul{list-style:none;margin:0;padding:0;display:grid;gap:.5rem}
+.foot-grid a{font-size:.9rem;color:#aab5cc;transition:color .2s}
+.foot-grid a:hover{color:var(--amber)}
+.foot-brand p{font-size:.9rem;line-height:1.8;margin:.7rem 0 0;max-width:26rem}
+.foot-bottom{
+  margin-top:1.8rem;padding-top:1.2rem;border-top:1px solid rgba(255,255,255,.1);
+  display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem;font-size:.82rem;
+}
+
+/* ===== Floating / Toast / Modal ===== */
+.to-top{
+  position:fixed;right:1rem;bottom:1rem;width:46px;height:46px;border-radius:14px;border:none;
+  background:var(--navy-2);color:#fff;font-size:1.05rem;box-shadow:var(--shadow-lg);
+  opacity:0;visibility:hidden;transform:translateY(10px);transition:all .3s;z-index:70;
+}
+.to-top.show{opacity:1;visibility:visible;transform:translateY(0)}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,18px);z-index:90;
+  background:#1b2a4a;color:#fff;padding:.7rem 1.2rem;border-radius:12px;font-size:.9rem;
+  box-shadow:var(--shadow-lg);opacity:0;visibility:hidden;transition:all .3s;
+}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(16,26,46,.62);z-index:95;
+  display:grid;place-items:center;padding:1rem;opacity:0;visibility:hidden;transition:all .28s;
+}
+.modal-mask.show{opacity:1;visibility:visible}
+.modal{
+  background:#fff;border-radius:18px;max-width:420px;width:100%;padding:1.6rem;
+  box-shadow:var(--shadow-lg);transform:translateY(14px);transition:transform .28s;
+}
+.modal-mask.show .modal{transform:translateY(0)}
+.modal h3{margin:0 0 .6rem;font-size:1.1rem}
+.modal p{margin:0 0 1.1rem;color:var(--muted);font-size:.92rem}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end;flex-wrap:wrap}
+.btn-sm{padding:.55rem 1.05rem;font-size:.88rem;border-radius:10px}
+.btn-line{background:#fff;border:1px solid var(--line);color:var(--ink-2)}
+.btn-line:hover{background:#f4f6fb}
+
+/* ===== Responsive ===== */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem}
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .feature-list{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .cta-band{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  nav.main-nav{
+    position:absolute;left:0;right:0;top:100%;background:#16233d;
+    border-bottom:1px solid rgba(255,255,255,.1);
+    max-height:0;overflow:hidden;transition:max-height .32s ease;
+  }
+  nav.main-nav.open{max-height:420px}
+  nav.main-nav ul{flex-direction:column;padding:.6rem .9rem 1rem;gap:.15rem}
+  nav.main-nav a{padding:.62rem .8rem}
+  .grid-3,.grid-2,.grid-4{grid-template-columns:1fr}
+  .feature-list{grid-template-columns:1fr}
+  .news-item{grid-template-columns:1fr;gap:.5rem}
+  .cta-band{padding:1.8rem 1.3rem}
+  .foot-grid{grid-template-columns:1fr}
+  section{padding:2.4rem 0}
+  .hero{padding:2.4rem 0 2.6rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-head">
+  <div class="container head-inner">
+    <a class="logo" href="#top" aria-label="小网站颜色免费直播 首页">
+      <span class="logo-mark" aria-hidden="true">色</span>
+      <span>小网站颜色免费直播</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="is-active">首页</a></li>
+        <li><a href="#channels">直播频道</a></li>
+        <li><a href="#features">平台优势</a></li>
+        <li><a href="#news">直播资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">入口指引</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-inner">
+      <div>
+        <span class="eyebrow">★ 高清流畅 · 免费观看 · 稳定在线</span>
+        <h1 id="heroTitle">小网站颜色免费直播，让每一次打开都有<em>清晰画面</em>与顺畅体验</h1>
+        <p class="lead">小网站颜色免费直播整合了多类热门直播频道与人气主播内容，页面轻量、加载迅速，支持手机、平板与电脑多端直接观看。无论你关注体育赛事、音乐演出、生活分享还是才艺互动，都能在同一个入口快速找到喜欢的频道。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#channels">进入直播频道 →</a>
+          <a class="btn btn-ghost" href="#features">了解平台优势</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>120+</b><span>在播频道</span></div>
+          <div><b>24h</b><span>持续在线</span></div>
+          <div><b>4.8</b><span>用户满意度评分</span></div>
+          <div><b>0.8s</b><span>平均起播时间</span></div>
+        </div>
+      </div>
+      <div class="hero-card">
+        <div class="screen">
+          <img src="https://images.unsplash.com/photo-1593784991095-a205069470b6?auto=format&fit=crop&w=900&q=70" alt="高清免费直播画面示例，小网站颜色免费直播频道正在播放现场节目">
+          <span class="live-badge"><i aria-hidden="true"></i>LIVE</span>
+        </div>
+        <div class="meta">
+          <strong>城市音乐现场 · 晚间场</strong>
+          <small>正在直播中 · 小网站颜色免费直播高清频道</small>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Channels -->
+  <section id="channels" class="sec-alt" aria-labelledby="channelsTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="sec-kicker">Live Channels</span>
+        <h2 id="channelsTitle">小网站颜色免费直播热门频道一览</h2>
+        <p>以下频道按内容类型分类呈现，均支持关键词搜索与标签筛选。点击“点赞”可记录你的偏好，点击“收藏”可把频道加入个人清单，所有操作都在当前页面即时反馈，无需刷新。</p>
+      </div>
+
+      <div class="filter-bar">
+        <div class="search-wrap">
+          <span class="ico" aria-hidden="true">🔍</span>
+          <label for="channelSearch" class="sr-only" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">搜索直播频道</label>
+          <input id="channelSearch" type="search" placeholder="搜索频道，如 体育 / 音乐 / 才艺" autocomplete="off">
+        </div>
+        <div class="chips" role="group" aria-label="频道标签筛选">
+          <button class="chip is-active" data-tag="all">全部</button>
+          <button class="chip" data-tag="体育">体育</button>
+          <button class="chip" data-tag="音乐">音乐</button>
+          <button class="chip" data-tag="才艺">才艺</button>
+          <button class="chip" data-tag="生活">生活</button>
+          <button class="chip" data-tag="游戏">游戏</button>
+        </div>
+      </div>
+
+      <div class="grid grid-3" id="channelGrid">
+        <article class="card" data-tag="体育" data-name="城市篮球夜赛直播">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1546519638-68e109498ffc?auto=format&fit=crop&w=800&q=70" alt="城市篮球夜赛高清免费直播画面，小网站颜色免费直播体育频道">
+            <span class="tagline">体育</span>
+          </div>
+          <div class="card-body">
+            <h3>城市篮球夜赛直播间</h3>
+            <p>每晚八点开播的都市夜赛栏目，多机位切换，画面稳定清晰，适合下班后快速进入比赛氛围。</p>
+            <div class="card-foot">
+              <button class="act-btn like-btn" data-base="1286">👍 点赞 <span>1286</span></button>
+              <button class="act-btn fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="音乐" data-name="城市音乐现场直播">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1501386761578-eac5c94b800a?auto=format&fit=crop&w=800&q=70" alt="城市音乐现场免费直播画面，小网站颜色免费直播音乐频道">
+            <span class="tagline">音乐</span>
+          </div>
+          <div class="card-body">
+            <h3>城市音乐现场 · 晚间场</h3>
+            <p>独立乐队与新声歌手的线下演出同步直播，弹幕点歌、曲目预告与返场互动一应俱全。</p>
+            <div class="card-foot">
+              <button class="act-btn like-btn" data-base="2043">👍 点赞 <span>2043</span></button>
+              <button class="act-btn fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="才艺" data-name="才艺互动直播间">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format&fit=crop&w=800&q=70" alt="才艺互动免费直播场景，小网站颜色免费直播才艺频道">
+            <span class="tagline">才艺</span>
+          </div>
+          <div class="card-body">
+            <h3>才艺互动直播间</h3>
+            <p>舞蹈、乐器、手工与脱口秀轮番登场，节奏轻快，适合碎片时间随手打开观看。</p>
+            <div class="card-foot">
+              <button class="act-btn like-btn" data-base="976">👍 点赞 <span>976</span></button>
+              <button class="act-btn fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="生活" data-name="生活分享直播">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=800&q=70" alt="生活美食分享免费直播画面，小网站颜色免费直播生活频道">
+            <span class="tagline">生活</span>
+          </div>
+          <div class="card-body">
+            <h3>生活分享 · 深夜厨房</h3>
+            <p>家常菜、咖啡与烘焙的慢节奏直播，边做边聊，画面色调柔和，观感舒适不刺眼。</p>
+            <div class="card-foot">
+              <button class="act-btn like-btn" data-base="1542">👍 点赞 <span>1542</span></button>
+              <button class="act-btn fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="游戏" data-name="游戏赛事直播">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=800&q=70" alt="游戏赛事免费直播画面，小网站颜色免费直播游戏频道">
+            <span class="tagline">游戏</span>
+          </div>
+          <div class="card-body">
+            <h3>游戏赛事 · 周末联赛</h3>
+            <p>周末联赛全程跟播，解说清晰、延迟低，赛程表与比分信息随时在页面内同步更新。</p>
+            <div class="card-foot">
+              <button class="act-btn like-btn" data-base="2317">👍 点赞 <span>2317</span></button>
+              <button class="act-btn fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="体育" data-name="户外运动直播">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1461896836934-ffe607ba8211?auto=format&fit=crop&w=800&q=70" alt="户外运动赛事免费直播画面，小网站颜色免费直播体育频道">
+            <span class="tagline">体育</span>
+          </div>
+          <div class="card-body">
+            <h3>户外运动 · 骑行与跑步</h3>
+            <p>公路骑行、城市马拉松与越野跑的现场直播，航拍与地面机位结合，画面层次丰富。</p>
+            <div class="card-foot">
+              <button class="act-btn like-btn" data-base="1108">👍 点赞 <span>1108</span></button>
+              <button class="act-btn fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <p class="empty-tip" id="emptyTip">没有找到匹配的频道，换一个关键词或选择“全部”标签试试。</p>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section id="features" aria-labelledby="featuresTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="sec-kicker">Platform Strengths</span>
+        <h2 id="featuresTitle">为什么选择小网站颜色免费直播</h2>
+        <p>平台围绕“打开即看、清晰稳定、操作简单”三个方向做产品打磨。从页面结构到播放链路，每一处细节都为了减少等待、降低操作成本，让免费直播真正好用。</p>
+      </div>
+      <div class="feature-list">
+        <div class="feature">
+          <div class="f-ico" aria-hidden="true">⚡</div>
+          <h3>轻量页面，秒级起播</h3>
+          <p>采用精简的页面结构与按需加载策略，首页资源占用低，移动网络下也能快速进入播放状态，减少等待带来的烦躁感。</p>
+        </div>
+        <div class="feature">
+          <div class="f-ico" aria-hidden="true">🎯</div>
+          <h3>画质自适应清晰</h3>
+          <p>播放器会根据当前网络状况自动调整码率，在网络波动时优先保证画面连续，恢复后再平滑提升清晰度，观感更自然。</p>
+        </div>
+        <div class="feature">
+          <div class="f-ico" aria-hidden="true">📱</div>
+          <h3>多端响应式适配</h3>
+          <p>从小屏手机到宽屏显示器，布局按比例流式伸缩，导航在移动端自动折叠，触控区域足够大，单手也可以顺畅切换频道。</p>
+        </div>
+        <div class="feature">
+          <div class="f-ico" aria-hidden="true">🔍</div>
+          <h3>分类与搜索并行</h3>
+          <p>频道按体育、音乐、才艺、生活、游戏等标签归类，配合即时搜索，输入关键词就能立刻过滤出目标频道，查找效率高。</p>
+        </div>
+        <div class="feature">
+          <div class="f-ico" aria-hidden="true">🔒</div>
+          <h3>观看环境更清爽</h3>
+          <p>页面信息层级清晰，干扰元素少，专注直播内容本身；焦点与悬停状态明确，键盘操作时同样能清楚定位当前所在位置。</p>
+        </div>
+        <div class="feature">
+          <div class="f-ico" aria-hidden="true">💬</div>
+          <h3>互动即时有反馈</h3>
+          <p>点赞、收藏、FAQ 展开等操作均在本地即时响应，状态可见、结果明确，帮助用户快速建立属于自己的常在频道清单。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- News -->
+  <section id="news" class="sec-alt" aria-labelledby="newsTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="sec-kicker">Live News</span>
+        <h2 id="newsTitle">小网站颜色免费直播近期动态与频道解析</h2>
+        <p>这里汇总了近期频道更新、播放体验优化与内容策划方向，方便新老用户了解平台节奏，也便于快速判断哪些栏目值得长期关注。</p>
+      </div>
+      <div class="news-list">
+        <article class="news-item">
+          <span class="news-date">2026-12-01</span>
+          <div>
+            <h3>体育频道新增夜赛机位，延迟进一步降低</h3>
+            <p>本周起，篮球与骑行类直播节目新增两路现场机位，并优化了推流链路，平均起播时间稳定在 0.8 秒左右，夜间高峰时段画面依旧流畅。</p>
+          </div>
+          <span class="news-tag">频道更新</span>
+        </article>
+        <article class="news-item">
+          <span class="news-date">2026-11-26</span>
+          <div>
+            <h3>音乐现场栏目扩容，周末连播场次增加</h3>
+            <p>应观众反馈，音乐现场栏目在周五至周日增加连播场次，覆盖独立乐队、民谣组合与原声演出，页面内可直接查看当晚曲目预告。</p>
+          </div>
+          <span class="news-tag">内容策划</span>
+        </article>
+        <article class="news-item">
+          <span class="news-date">2026-11-18</span>
+          <div>
+            <h3>移动端导航与筛选体验优化上线</h3>
+            <p>移动端新增折叠式导航，频道筛选支持关键词即时过滤；同时扩大标签按钮的触控面积，减少误触，单手切换频道更加从容。</p>
+          </div>
+          <span class="news-tag">体验优化</span>
+        </article>
+        <article class="news-item">
+          <span class="news-date">2026-11-09</span>
+          <div>
+            <h3>生活类直播间推出「深夜厨房」主题</h3>
+            <p>面向晚间观众的新主题上线，选题以家常菜、咖啡冲煮与简易烘焙为主，节奏舒缓，画面色调经过专门调校，长时间观看不易视觉疲劳。</p>
+          </div>
+          <span class="news-tag">主题上线</span>
+        </article>
+        <article class="news-item">
+          <span class="news-date">2026-10-30</span>
+          <div>
+            <h3>画质自适应策略升级，弱网更稳</h3>
+            <p>播放器在检测到网络波动后会更快降档保连续，网络恢复后分阶段回升画质，避免画质反复跳变带来的不适感。</p>
+          </div>
+          <span class="news-tag">技术优化</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Guide / how to use -->
+  <section id="join" aria-labelledby="joinTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="sec-kicker">Getting Started</span>
+        <h2 id="joinTitle">三步开始观看小网站颜色免费直播</h2>
+        <p>无需复杂设置，也不需要额外注册流程。按照下面的顺序操作，通常在一分钟内即可完成从进入到观看的全过程。</p>
+      </div>
+      <div class="grid grid-3">
+        <div class="feature">
+          <div class="f-ico" aria-hidden="true">1</div>
+          <h3>选择频道</h3>
+          <p>在首页频道区通过标签筛选或搜索框定位感兴趣的栏目，也可以直接浏览热门推荐，看看当前正在直播的内容。</p>
+        </div>
+        <div class="feature">
+          <div class="f-ico" aria-hidden="true">2</div>
+          <h3>开始播放</h3>
+          <p>点击频道卡片进入播放页，播放器会自动匹配当前网络条件选择合适的清晰度，无需手动调整即可获得流畅画面。</p>
+        </div>
+        <div class="feature">
+          <div class="f-ico" aria-hidden="true">3</div>
+          <h3>记录偏好</h3>
+          <p>对喜欢的频道点赞或收藏，页面会即时保存当前状态，下次访问时更容易回忆起哪些栏目符合自己的观看习惯。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="sec-alt" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="sec-kicker">FAQ</span>
+        <h2 id="faqTitle">关于小网站颜色免费直播的常见问题</h2>
+        <p>以下问题来自近期用户的集中反馈，涵盖观看体验、页面操作与内容更新等方面，点击标题即可展开查看完整解答。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item open">
+          <button class="faq-q" aria-expanded="true">小网站颜色免费直播需要注册或付费吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>观看公开频道不需要额外注册，也不涉及付费流程。页面内的点赞与收藏属于本地交互，仅用于记录浏览偏好，操作结果会立即显示在按钮状态上。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">移动端打开后画面不够流畅怎么办？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>建议先切换到更稳定的网络环境，播放器会自动按网络状况调整清晰度。页面本身已做过轻量处理，若仍有卡顿，可关闭后台占用的应用后再刷新观看。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">频道多久更新一次？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>频道列表按周更新，遇到大型赛事或演出节点会临时增加场次。近期动态栏目会同步记录更新内容，方便用户掌握节奏。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">可以在电脑上全屏观看吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以。页面采用响应式布局，在宽屏显示器上会自动展开为更宽的排版，播放器同样支持全屏模式，键盘快捷键可直接退出全屏。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">搜索找不到想看的内容怎么办？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以尝试使用更短的关键词，或先点击“全部”标签恢复完整列表，再按分类浏览。搜索框支持频道名称与标签文字的即时匹配。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section aria-labelledby="ctaTitle">
+    <div class="container">
+      <div class="cta-band">
+        <div>
+          <h2 id="ctaTitle">现在就把小网站颜色免费直播加入收藏夹</h2>
+          <p>清晰画面、稳定播放、分类清晰。无论使用手机还是电脑，打开即可进入感兴趣的高清免费直播频道，把喜欢的节目留在手边。</p>
+        </div>
+        <a class="btn btn-primary" href="#channels">前往频道列表 →</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-foot">
+  <div class="container">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <div class="logo" style="color:#fff">
+          <span class="logo-mark" aria-hidden="true">色</span>
+          <span>小网站颜色免费直播</span>
+        </div>
+        <p>小网站颜色免费直播专注于聚合高清免费直播频道与优质主播放送内容，提供轻量、稳定、清晰的免费直播观看体验，支持多端响应式访问。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#channels">直播频道</a></li>
+          <li><a href="#features">平台优势</a></li>
+          <li><a href="#news">直播资讯</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>热门标签</h3>
+        <ul>
+          <li><a href="#channels">体育直播</a></li>
+          <li><a href="#channels">音乐现场</a></li>
+          <li><a href="#channels">才艺互动</a></li>
+          <li><a href="#channels">生活分享</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>观看提示</h3>
+        <ul>
+          <li><a href="#join">三步开始观看</a></li>
+          <li><a href="#faq">流畅度说明</a></li>
+          <li><a href="#news">频道更新动态</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 小网站颜色免费直播 · 保留所有权利</span>
+      <span>页面内容为频道导航与介绍信息，观看体验以实际网络环境为准</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">分享提示</h3>
+    <p id="modalText">已为你准备好页面链接，点击下方按钮即可复制或分享给朋友。</p>
+    <div class="modal-actions">
+      <button class="btn btn-line btn-sm" id="modalCancel">关闭</button>
+      <button class="btn btn-primary btn-sm" id="modalCopy">复制链接</button>
+    </div>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"小网站颜色免费直播",
+  "url":"https://www.xiaowangzhan-color.com/",
+  "description":"小网站颜色免费直播，聚合高清免费直播频道、小网站颜色直播入口与热门主播，提供稳定流畅的免费直播观看体验。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"小网站颜色免费直播",
+    "logo":"https://www.xiaowangzhan-color.com/logo.png"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.xiaowangzhan-color.com/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  if(navToggle){
+    navToggle.addEventListener('click', function(){
+      var open = mainNav.classList.toggle('open');
+      navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    mainNav.addEventListener('click', function(e){
+      if(e.target.tagName === 'A'){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+      }
+    });
+  }
+
+  /* 选中导航高亮 */
+  var navLinks = Array.prototype.slice.call(mainNav.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){
+    var id = a.getAttribute('href');
+    return id && id.length > 1 ? document.querySelector(id) : null;
+  }).filter(Boolean);
+  function updateActive(){
+    var pos = window.scrollY + 120, current = null;
+    sections.forEach(function(s){
+      if(s.offsetTop <= pos) current = s;
+    });
+    navLinks.forEach(function(a){
+      var target = a.getAttribute('href');
+      var match = current && ('#' + current.id) === target;
+      a.classList.toggle('is-active', !!match);
+    });
+  }
+  window.addEventListener('scroll', updateActive, {passive:true});
+  updateActive();
+
+  /* 筛选 + 搜索 */
+  var grid = document.getElementById('channelGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var search = document.getElementById('channelSearch');
+  var emptyTip = document.getElementById('emptyTip');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var kw = (search.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tag = card.getAttribute('data-tag') || '';
+      var name = (card.getAttribute('data-name') || '').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var tagOk = (activeTag === 'all') || (tag === activeTag);
+      var kwOk = !kw || name.indexOf(kw) > -1 || text.indexOf(kw) > -1;
+      var show = tagOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.classList.toggle('show', visible === 0);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('is-active'); });
+      chip.classList.add('is-active');
+      activeTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  var searchTimer = null;
+  search.addEventListener('input', function(){
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(applyFilter, 160);
+  });
+
+  /* 点赞与收藏 */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){
+      toast.classList.remove('show');
+    }, 2200);
+  }
+
+  document.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like-btn');
+    if(likeBtn){
+      var span = likeBtn.querySelector('span');
+      var base = parseInt(likeBtn.getAttribute('data-base'), 10) || 0;
+      var on = likeBtn.classList.toggle('is-on');
+      span.textContent = on ? (base + 1) : base;
+      likeBtn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      showToast(on ? '已为这个频道点赞' : '已取消点赞');
+      return;
+    }
+    var favBtn = e.target.closest('.fav-btn');
+    if(favBtn){
+      var fav = favBtn.classList.toggle('is-fav');
+      favBtn.textContent = fav ? '★ 已收藏' : '☆ 收藏';
+      favBtn.setAttribute('aria-pressed', fav ? 'true' : 'false');
+      showToast(fav ? '已加入收藏清单' : '已从收藏清单移除');
+    }
+  });
+
+  /* FAQ 折叠 */
+  var faqItems = Array.prototype.slice.call(document.querySelectorAll('.faq-item'));
+  faqItems.forEach(function(item){
+    var btn = item.querySelector('.faq-q');
+    btn.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      faqItems.forEach(function(other){
+        other.classList.remove('open');
+        var b = other.querySelector('.faq-q');
+        if(b) b.setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        btn.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 480);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 分享弹窗 + 复制 */
+  var modalMask = document.getElementById('modalMask');
+  var modalCopy = document.getElementById('modalCopy');
+  var modalCancel = document.getElementById('modalCancel');
+
+  document.querySelectorAll('a[href="#channels"]').forEach(function(a){
+    a.addEventListener('click', function(e){
+      if(a.textContent.indexOf('进入') > -1 || a.textContent.indexOf('前往') > -1){
+        e.preventDefault();
+        document.getElementById('channels').scrollIntoView({behavior:'smooth'});
+        modalMask.classList.add('show');
+      }
+    });
+  });
+
+  modalCancel.addEventListener('click', function(){
+    modalMask.classList.remove('show');
+  });
+  modalMask.addEventListener('click', function(e){
+    if(e.target === modalMask) modalMask.classList.remove('show');
+  });
+
+  function copyLink(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制到剪贴板');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+    modalMask.classList.remove('show');
+  }
+  modalCopy.addEventListener('click', copyLink);
+
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') modalMask.classList.remove('show');
+  });
+})();
+</script>
+</body>
+</html>
