@@ -1,0 +1,886 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>大成影视_影视制作与宣传片拍摄_品牌广告片策划服务</title>
+<meta name="description" content="大成影视专注企业宣传片、品牌广告片与短视频制作，提供从策划、拍摄到后期调色的全流程影视制作服务，助力品牌影像升级。">
+<meta name="keywords" content="大成影视,影视制作,企业宣传片拍摄,品牌广告片,短视频制作">
+<meta name="robots" content="index,follow">
+<link rel="preload" as="image" href="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=1600&q=80">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "大成影视",
+  "alternateName": "大成影视制作",
+  "url": "https://www.dacheng-film.example",
+  "description": "大成影视是一家专注企业宣传片、品牌广告片与短视频制作的影像服务机构，提供策划、拍摄、后期调色与交付全流程服务。",
+  "foundingDate": "2009",
+  "areaServed": "华东地区及全国",
+  "address": {
+    "@type": "PostalAddress",
+    "addressCountry": "CN",
+    "addressLocality": "杭州",
+    "streetAddress": "滨江区创意产业园"
+  },
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "telephone": "+86-571-8888-6666",
+    "contactType": "客户服务",
+    "availableLanguage": "zh-CN"
+  },
+  "sameAs": [
+    "https://weibo.example/dachengfilm",
+    "https://www.douyin.example/dachengfilm"
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "大成影视官方网站",
+  "url": "https://www.dacheng-film.example",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.dacheng-film.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --ink:#101820;
+  --ink-2:#1c2833;
+  --brand:#0f6ea8;
+  --brand-2:#16a0c4;
+  --accent:#f2a33c;
+  --line:#dfe6ec;
+  --bg:#f4f7fa;
+  --card:#ffffff;
+  --muted:#5b6b78;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(16,24,32,.08);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--brand-2)}
+.wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 1.1rem}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:1rem;top:1rem;background:#fff;padding:.6rem 1rem;border-radius:8px;z-index:99;box-shadow:var(--shadow)}
+
+/* Header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.bar{display:flex;align-items:center;gap:1rem;height:68px}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.22rem;letter-spacing:.5px;color:var(--ink);flex:0 0 auto}
+.logo .mark{
+  width:36px;height:36px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  display:grid;place-items:center;color:#fff;font-size:.85rem;font-weight:700;
+  box-shadow:0 6px 16px rgba(15,110,168,.3);
+}
+nav.main{margin-left:auto;display:flex;align-items:center;gap:.15rem}
+nav.main a{
+  color:var(--ink-2);font-size:.95rem;padding:.5rem .72rem;border-radius:9px;
+  transition:background .2s,color .2s;
+}
+nav.main a:hover,nav.main a:focus-visible{background:#e8f3fa;color:var(--brand);outline:none}
+nav.main a:focus-visible{box-shadow:0 0 0 2px var(--brand-2)}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  border:none;cursor:pointer;font:inherit;border-radius:10px;
+  padding:.62rem 1.15rem;font-weight:600;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn:active{transform:translateY(1px)}
+.btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;box-shadow:0 8px 20px rgba(15,110,168,.28)}
+.btn-primary:hover{box-shadow:0 12px 26px rgba(15,110,168,.38);color:#fff}
+.btn-ghost{background:#eef4f9;color:var(--brand);border:1px solid #d7e6f1}
+.btn-ghost:hover{background:#e2eef7}
+.burger{
+  display:none;margin-left:auto;background:#eef4f9;border:1px solid var(--line);
+  width:42px;height:42px;border-radius:10px;cursor:pointer;padding:0;
+}
+.burger span{display:block;width:20px;height:2px;background:var(--ink);margin:4px auto;transition:.25s}
+.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+.burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+
+/* Hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,#0b2b3e 0%,#0f6ea8 55%,#16a0c4 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:url("https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=1600&q=80") center/cover no-repeat;
+  opacity:.22;
+}
+.hero .wrap{position:relative;z-index:2;padding:5.2rem 1.1rem 4.6rem}
+.hero h1{font-size:clamp(1.9rem,4.6vw,3.1rem);line-height:1.28;margin:0 0 1rem;font-weight:800;letter-spacing:.5px}
+.hero .lead{font-size:clamp(1rem,1.7vw,1.16rem);max-width:40em;color:#e6f3fa;margin:0 0 1.8rem}
+.hero .cta{display:flex;flex-wrap:wrap;gap:.8rem}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:3rem}
+.stat{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);border-radius:var(--radius);padding:1rem 1.1rem;backdrop-filter:blur(4px)}
+.stat b{display:block;font-size:1.5rem;line-height:1.2;color:#fff}
+.stat span{font-size:.84rem;color:#cfe9f7}
+
+/* Sections */
+section{padding:4rem 0}
+.sec-head{max-width:46em;margin-bottom:2.2rem}
+.sec-head h2{font-size:clamp(1.5rem,2.8vw,2.05rem);margin:0 0 .7rem;font-weight:800;letter-spacing:.4px}
+.sec-head p{margin:0;color:var(--muted)}
+.eyebrow{display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:2px;color:var(--brand);background:#e8f3fa;padding:.28rem .7rem;border-radius:999px;margin-bottom:.8rem;text-transform:uppercase}
+.alt{background:#fff}
+
+.grid{display:grid;gap:1.3rem}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.g4{grid-template-columns:repeat(4,1fr)}
+
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c9dfee}
+.card .thumb{aspect-ratio:16/10;overflow:hidden;background:#e7eef4}
+.card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.card:hover .thumb img{transform:scale(1.06)}
+.card .body{padding:1.15rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card h3{margin:0;font-size:1.08rem;font-weight:700}
+.card p{margin:0;color:var(--muted);font-size:.93rem;flex:1}
+.tag-row{display:flex;flex-wrap:wrap;gap:.4rem}
+.tag{font-size:.76rem;color:var(--brand);background:#eaf4fb;border:1px solid #d5e8f5;padding:.12rem .55rem;border-radius:999px}
+.card .meta{display:flex;align-items:center;gap:.6rem;font-size:.82rem;color:var(--muted);margin-top:.4rem}
+.card .meta .dot{width:4px;height:4px;border-radius:50%;background:#b9c8d3}
+
+/* filter */
+.filters{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.6rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.42rem 1rem;font-size:.9rem;cursor:pointer;transition:.2s;font-family:inherit;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip[aria-pressed="true"]{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;border-color:transparent;box-shadow:0 6px 14px rgba(15,110,168,.28)}
+.search-box{display:flex;gap:.6rem;margin-bottom:1.2rem;flex-wrap:wrap}
+.search-box input{
+  flex:1 1 220px;min-width:0;padding:.62rem .9rem;border:1px solid var(--line);border-radius:10px;
+  font:inherit;font-size:.95rem;background:#fff;color:var(--ink);
+}
+.search-box input:focus{outline:none;border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(22,160,196,.16)}
+.count-note{font-size:.86rem;color:var(--muted);margin:0 0 1rem}
+.empty{display:none;padding:2rem;text-align:center;color:var(--muted);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* showreel / split */
+.split{display:grid;grid-template-columns:1.05fr .95fr;gap:2.2rem;align-items:center}
+.split .media{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line)}
+.fill-list{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.7rem}
+.fill-list li{display:flex;gap:.7rem;align-items:flex-start;font-size:.96rem;color:var(--ink-2)}
+.fill-list li::before{
+  content:"✓";flex:0 0 22px;height:22px;border-radius:50%;
+  background:#e8f3fa;color:var(--brand);font-size:.78rem;display:grid;place-items:center;font-weight:700;
+}
+
+/* process */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem;counter-reset:s}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.2rem;position:relative;transition:.22s}
+.step:hover{box-shadow:var(--shadow);transform:translateY(-4px)}
+.step::before{
+  counter-increment:s;content:"0" counter(s);
+  font-size:1.5rem;font-weight:800;color:#c7dff0;display:block;line-height:1;margin-bottom:.5rem;
+}
+.step h3{margin:0 0 .4rem;font-size:1rem}
+.step p{margin:0;font-size:.9rem;color:var(--muted)}
+
+/* like/fav bar */
+.actions{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-top:1rem}
+.act{
+  display:inline-flex;align-items:center;gap:.45rem;background:#fff;border:1px solid var(--line);
+  border-radius:999px;padding:.42rem .95rem;font:inherit;font-size:.88rem;color:var(--ink-2);cursor:pointer;transition:.2s;
+}
+.act:hover{border-color:var(--brand-2);color:var(--brand)}
+.act:focus-visible{outline:none;box-shadow:0 0 0 3px rgba(22,160,196,.25)}
+.act.on{background:#e8f3fa;border-color:#bfe0f2;color:var(--brand);font-weight:700}
+.act .ic{font-size:1rem;line-height:1}
+
+/* FAQ */
+.faq{display:grid;gap:.8rem}
+details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.2rem 1.1rem;transition:.2s;
+}
+details[open]{border-color:#bfe0f2;box-shadow:var(--shadow)}
+summary{
+  cursor:pointer;list-style:none;padding:.95rem 0;font-weight:600;font-size:1rem;display:flex;gap:.7rem;align-items:center;
+}
+summary::-webkit-details-marker{display:none}
+summary::before{content:"＋";color:var(--brand);font-weight:700;transition:transform .2s}
+details[open] summary::before{content:"－"}
+details p{margin:0 0 1rem;color:var(--muted);font-size:.94rem}
+
+/* contact */
+.contact{background:linear-gradient(135deg,#0b2b3e,#0f6ea8);color:#fff;border-radius:18px;padding:2.4rem;display:grid;grid-template-columns:1.1fr .9fr;gap:2rem}
+.contact h2{font-size:clamp(1.4rem,2.6vw,1.9rem);margin:0 0 .8rem}
+.contact p{color:#d6ebf7;margin:0 0 1.2rem}
+.contact .info{list-style:none;padding:0;margin:0;display:grid;gap:.7rem;font-size:.94rem;color:#e3f3fb}
+.contact .info b{color:#fff}
+.form{display:grid;gap:.75rem}
+.form input,.form textarea{
+  width:100%;padding:.7rem .9rem;border-radius:10px;border:1px solid rgba(255,255,255,.28);
+  background:rgba(255,255,255,.1);color:#fff;font:inherit;font-size:.94rem;
+}
+.form input::placeholder,.form textarea::placeholder{color:#b8d8ea}
+.form input:focus,.form textarea:focus{outline:none;border-color:#7fd2ee;box-shadow:0 0 0 3px rgba(127,210,238,.22)}
+.form .btn-primary{background:#f2a33c;box-shadow:0 8px 20px rgba(242,163,60,.35)}
+.form .btn-primary:hover{background:#e5942c;color:#fff}
+
+/* footer */
+footer.site{background:#0c1620;color:#b8c7d3;padding:3rem 0 1.6rem;margin-top:1rem}
+.fgrid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+footer h4{color:#fff;font-size:.98rem;margin:0 0 .8rem}
+footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.42rem;font-size:.9rem}
+footer a{color:#b8c7d3}
+footer a:hover{color:#7fd2ee}
+.fbot{border-top:1px solid #1e2c38;margin-top:2rem;padding-top:1.1rem;display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.84rem;color:#7f93a3}
+.note{font-size:.82rem;color:#7f93a3;line-height:1.9}
+
+/* toast & top */
+#toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:#101820;color:#fff;padding:.7rem 1.15rem;border-radius:10px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:.28s;z-index:90;box-shadow:0 12px 30px rgba(0,0,0,.3);
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+#top{
+  position:fixed;right:18px;bottom:22px;width:44px;height:44px;border-radius:50%;
+  background:#fff;border:1px solid var(--line);color:var(--brand);box-shadow:var(--shadow);
+  cursor:pointer;font-size:1.1rem;opacity:0;pointer-events:none;transition:.25s;z-index:60;
+}
+#top.show{opacity:1;pointer-events:auto}
+#top:hover{background:var(--brand);color:#fff}
+
+/* focus */
+:focus-visible{outline:2px solid var(--brand-2);outline-offset:2px}
+
+/* responsive */
+@media (max-width:1024px){
+  .g4{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .contact{grid-template-columns:1fr;padding:2rem 1.6rem}
+  .fgrid{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:860px){
+  .split{grid-template-columns:1fr;gap:1.4rem}
+  .g3{grid-template-columns:repeat(2,1fr)}
+  .stats{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  .burger{display:block}
+  .bar{height:60px}
+  nav.main{
+    position:absolute;left:0;right:0;top:60px;flex-direction:column;align-items:stretch;
+    background:#fff;border-bottom:1px solid var(--line);padding:.6rem .8rem 1rem;gap:.2rem;
+    display:none;box-shadow:var(--shadow);
+  }
+  nav.main.open{display:flex}
+  nav.main a{padding:.7rem .6rem}
+  .bar .btn-primary{display:none}
+  section{padding:3rem 0}
+  .hero .wrap{padding:3.4rem 1.1rem 3rem}
+  .g3,.g2{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .fgrid{grid-template-columns:1fr}
+}
+@media (max-width:420px){
+  .stats{grid-template-columns:1fr}
+  .g4{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap bar">
+    <a class="logo" href="#top" aria-label="大成影视 首页">
+      <span class="mark" aria-hidden="true">大成</span>
+      <span>大成影视</span>
+    </a>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainnav">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="main" id="mainnav" aria-label="主导航">
+      <a href="#services">业务方向</a>
+      <a href="#works">代表作品</a>
+      <a href="#process">制作流程</a>
+      <a href="#insight">行业观察</a>
+      <a href="#faq">常见问题</a>
+      <a href="#contact">预约沟通</a>
+    </nav>
+    <a class="btn btn-primary" href="#contact">获取报价</a>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap">
+      <span class="eyebrow" style="background:rgba(255,255,255,.16);color:#e3f5ff">影视制作全流程服务</span>
+      <h1>大成影视：用一支影像，讲清一个品牌</h1>
+      <p class="lead">大成影视自2009年起专注企业宣传片、品牌广告片与短视频制作，把策划、拍摄、后期调色与交付放在同一支团队里完成。我们相信影像不是装饰，而是可被记住的表达方式。</p>
+      <div class="cta">
+        <a class="btn btn-primary" href="#works">查看代表作品</a>
+        <a class="btn btn-ghost" href="#contact" style="background:rgba(255,255,255,.14);border-color:rgba(255,255,255,.35);color:#fff">预约方案沟通</a>
+      </div>
+      <div class="stats">
+        <div class="stat"><b>16年</b><span>影像制作经验</span></div>
+        <div class="stat"><b>680+</b><span>完成项目数量</span></div>
+        <div class="stat"><b>240+</b><span>长期合作品牌</span></div>
+        <div class="stat"><b>4K/8K</b><span>主流拍摄与交付规格</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="services" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">业务方向</span>
+        <h2>四条主线，覆盖品牌影像的完整需求</h2>
+        <p>大成影视把常见需求拆成四条稳定主线，每条主线都有独立的主创配置与标准交付周期，避免项目中途反复补位。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=900&q=80" alt="大成影视企业宣传片拍摄现场，团队在会议室进行拍摄沟通" loading="lazy"></div>
+          <div class="body">
+            <div class="tag-row"><span class="tag">企业宣传片</span><span class="tag">形象片</span></div>
+            <h3>企业宣传片与形象片</h3>
+            <p>面向制造业、科技公司与连锁品牌，梳理企业成长逻辑、产线场景与团队气质，形成可用于官网、展会与招商场合的通用版本。</p>
+            <div class="meta"><span>周期 25–45 天</span><span class="dot"></span><span>含脚本与分镜</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=900&q=80" alt="大成影视品牌广告片拍摄外景，摄影师正在调整镜头与光线" loading="lazy"></div>
+          <div class="body">
+            <div class="tag-row"><span class="tag">品牌广告片</span><span class="tag">TVC</span></div>
+            <h3>品牌广告片与 TVC</h3>
+            <p>围绕单一传播目标做创意收敛，用电影感镜头语言呈现产品质感，适配投放渠道的横竖版再剪辑，一次拍摄多尺寸交付。</p>
+            <div class="meta"><span>周期 30–60 天</span><span class="dot"></span><span>含创意提案</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=900&q=80" alt="大成影视短视频制作工作室，剪辑师在调色台前处理素材" loading="lazy"></div>
+          <div class="body">
+            <div class="tag-row"><span class="tag">短视频</span><span class="tag">信息流</span></div>
+            <h3>短视频与信息流素材</h3>
+            <p>用轻量拍摄节奏覆盖产品卖点讲解、门店探访与人物访谈，按月产出可复用的素材库，配合账号运营节奏持续供给内容。</p>
+            <div class="meta"><span>周期 7–15 天</span><span class="dot"></span><span>支持按月合作</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=900&q=80" alt="大成影视纪录片拍摄，摄像师在自然光环境中跟拍人物" loading="lazy"></div>
+          <div class="body">
+            <div class="tag-row"><span class="tag">纪实影像</span><span class="tag">人物纪录片</span></div>
+            <h3>纪录片与人物访谈</h3>
+            <p>适合需要沉淀年份感的品牌与机构，通过长期跟拍与深度访谈，把看不见的工艺细节与人物故事转换成可信的叙事线索。</p>
+            <div class="meta"><span>周期 45–90 天</span><span class="dot"></span><span>支持多期连载</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1542038784456-1ea8e935640e?auto=format&fit=crop&w=900&q=80" alt="大成影视后期调色环节，调色师在多屏工作站前校色" loading="lazy"></div>
+          <div class="body">
+            <div class="tag-row"><span class="tag">后期制作</span><span class="tag">调色剪辑</span></div>
+            <h3>后期制作与修复重剪</h3>
+            <p>提供调色、特效合成、声音设计与旧素材修复，把多年积累的原始素材重新剪辑成新版本，延长已有资产的使用周期。</p>
+            <div class="meta"><span>周期 5–20 天</span><span class="dot"></span><span>支持远程审片</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=900&q=80" alt="大成影视活动现场拍摄，摄像机与灯光设备就位准备开拍" loading="lazy"></div>
+          <div class="body">
+            <div class="tag-row"><span class="tag">活动记录</span><span class="tag">发布会</span></div>
+            <h3>发布会与活动记录</h3>
+            <p>多机位记录发布会、年会与开业活动，当天交付精彩集锦，三日内交付完整回顾片，兼顾现场大屏播放与后续传播两种用途。</p>
+            <div class="meta"><span>周期 1–5 天</span><span class="dot"></span><span>支持当日交付</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="works">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">代表作品</span>
+        <h2>按类型浏览大成影视近期完成的影像项目</h2>
+        <p>以下项目按行业标签分类，可用关键词筛选。每条记录都保留了实际拍摄场景与交付格式，方便对照自身需求做判断。</p>
+      </div>
+
+      <div class="search-box">
+        <input type="search" id="q" placeholder="输入关键词筛选，例如：制造、门店、访谈、调色" aria-label="搜索作品">
+        <button class="btn btn-ghost" id="resetBtn" type="button">重置筛选</button>
+      </div>
+      <div class="filters" id="filters" role="group" aria-label="作品标签筛选">
+        <button class="chip" data-f="all" aria-pressed="true">全部</button>
+        <button class="chip" data-f="企业宣传片" aria-pressed="false">企业宣传片</button>
+        <button class="chip" data-f="品牌广告片" aria-pressed="false">品牌广告片</button>
+        <button class="chip" data-f="短视频" aria-pressed="false">短视频</button>
+        <button class="chip" data-f="纪录片" aria-pressed="false">纪录片</button>
+        <button class="chip" data-f="后期制作" aria-pressed="false">后期制作</button>
+      </div>
+      <p class="count-note" id="countNote" aria-live="polite">共 6 个项目</p>
+
+      <div class="grid g3" id="workGrid">
+        <article class="card" data-tags="企业宣传片 制造 产线">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=900&q=80" alt="大成影视为精密制造企业拍摄宣传片，工程师在产线旁演示设备装配" loading="lazy"></div>
+          <div class="body">
+            <div class="tag-row"><span class="tag">企业宣传片</span><span class="tag">制造</span></div>
+            <h3>精密制造企业年度形象片</h3>
+            <p>以车间晨班开机为开场，用连续跟拍交代装配精度与质检流程，配合工程师口述形成技术可信度，交付 6 分钟完整版与 90 秒招商版。</p>
+            <div class="meta"><span>成片 6 分钟</span><span class="dot"></span><span>多机位拍摄</span></div>
+          </div>
+        </article>
+        <article class="card" data-tags="品牌广告片 新品 质感">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=900&q=80" alt="大成影视新品广告片拍摄现场，产品静物在柔光箱下呈现金属质感" loading="lazy"></div>
+          <div class="body">
+            <div class="tag-row"><span class="tag">品牌广告片</span><span class="tag">新品</span></div>
+            <h3>消费电子新品上市广告片</h3>
+            <p>从材质反光与结构缝隙入手，用微距与运动镜头完成产品语言表达，同期完成横版 30 秒、竖版 15 秒与静帧海报三套交付。</p>
+            <div class="meta"><span>成片 30 秒</span><span class="dot"></span><span>微距与高速摄影</span></div>
+          </div>
+        </article>
+        <article class="card" data-tags="短视频 门店 内容运营">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1492562080023-ab3db95bfbce?auto=format&fit=crop&w=900&q=80" alt="大成影视拍摄门店短视频，店员在收银台前与顾客交流的自然场景" loading="lazy"></div>
+          <div class="body">
+            <div class="tag-row"><span class="tag">短视频</span><span class="tag">门店</span></div>
+            <h3>连锁门店月度短视频素材库</h3>
+            <p>按季度集中拍摄，单次覆盖 12 家门店的服务动线与场景片段，剪辑成可自由拼接的素材库，供品牌方按月发布。</p>
+            <div class="meta"><span>单月 20 条</span><span class="dot"></span><span>按月滚动更新</span></div>
+          </div>
+        </article>
+        <article class="card" data-tags="纪录片 人物 访谈 工艺">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=900&q=80" alt="大成影视拍摄人物纪录片，工匠在工作台前专注打磨手作器物的细节" loading="lazy"></div>
+          <div class="body">
+            <div class="tag-row"><span class="tag">纪录片</span><span class="tag">访谈</span></div>
+            <h3>手作工艺人物纪录片</h3>
+            <p>三次回访同一位工艺师，记录从选料到成器的完整周期，用旁白与现场声保留真实节奏，成片在品牌年度展映中使用。</p>
+            <div class="meta"><span>成片 18 分钟</span><span class="dot"></span><span>三次回访</span></div>
+          </div>
+        </article>
+        <article class="card" data-tags="后期制作 调色 修复">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?auto=format&fit=crop&w=900&q=80" alt="大成影视后期制作工位，显示器和调色台上正在处理多机位素材" loading="lazy"></div>
+          <div class="body">
+            <div class="tag-row"><span class="tag">后期制作</span><span class="tag">调色</span></div>
+            <h3>旧素材整理与重剪升级</h3>
+            <p>把品牌历年积累的素材按主题重新归类，完成画面修复与统一调色，重剪出三部不同时长的版本，用于官网与展会轮播。</p>
+            <div class="meta"><span>成片 3 版本</span><span class="dot"></span><span>含素材归档</span></div>
+          </div>
+        </article>
+        <article class="card" data-tags="品牌广告片 地产 城市">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=900&q=80" alt="大成影视城市影像拍摄，航拍与地面机位同步记录建筑群与天际线" loading="lazy"></div>
+          <div class="body">
+            <div class="tag-row"><span class="tag">品牌广告片</span><span class="tag">城市</span></div>
+            <h3>城市更新项目影像提案</h3>
+            <p>以早晚两个时段的光线变化串联街区改造前后，结合居民访谈呈现生活气息，用航拍与地面跟拍交接完成空间尺度表达。</p>
+            <div class="meta"><span>成片 4 分钟</span><span class="dot"></span><span>航拍授权齐全</span></div>
+          </div>
+        </article>
+      </div>
+      <div class="empty" id="empty">没有匹配的项目，试试更换关键词，或点击“重置筛选”。</div>
+
+      <div class="actions">
+        <button class="act" id="likeBtn" type="button" aria-pressed="false"><span class="ic">♡</span><span class="txt">喜欢</span><span class="num" id="likeNum">326</span></button>
+        <button class="act" id="favBtn" type="button" aria-pressed="false"><span class="ic">☆</span><span class="txt">收藏作品集</span></button>
+        <button class="act" id="copyBtn" type="button"><span class="ic">⧉</span><span class="txt">复制本页链接</span></button>
+        <button class="act" id="shareBtn" type="button"><span class="ic">↗</span><span class="txt">分享给同事</span></button>
+      </div>
+    </div>
+  </section>
+
+  <section id="process" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">制作流程</span>
+        <h2>从需求到交付，四个阶段把不确定性压到最低</h2>
+        <p>大成影视在项目启动前就把脚本、场地、周期与审片节点确认清楚，让每个阶段都能看到确定的成果物。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>需求梳理与创意提案</h3>
+          <p>先明确影像的使用场合与目标观众，再决定叙事结构。此阶段输出创意方向、参考片与初步分镜，避免拍完才发现方向偏离。</p>
+        </div>
+        <div class="step">
+          <h3>脚本定稿与前期筹备</h3>
+          <p>确认拍摄清单、场地勘景、演员与设备方案。时间表细化到每个镜头的拍摄顺序，遇到天气或场地变化时能快速替换预案。</p>
+        </div>
+        <div class="step">
+          <h3>实拍执行与现场记录</h3>
+          <p>摄影、灯光、录音与场记同步在场，重要镜头保留多套方案。现场完成素材备份与初步标记，为后期节省大量沟通成本。</p>
+        </div>
+        <div class="step">
+          <h3>后期制作与多版本交付</h3>
+          <p>粗剪、调色、混音、字幕逐环节确认。交付时同时提供完整版与短版，并附工程文件清单，方便后续二次剪辑与延展使用。</p>
+        </div>
+      </div>
+      <div class="split" style="margin-top:2.6rem">
+        <div class="media">
+          <img src="https://images.unsplash.com/photo-1536240478700-b869070f9279?auto=format&fit=crop&w=1200&q=80" alt="大成影视摄影团队在拍摄现场调试摄影机与监视器，准备开机拍摄" loading="lazy">
+        </div>
+        <div>
+          <h3 style="margin:0 0 .6rem;font-size:1.3rem">把“能做”变成“可交付”</h3>
+          <p style="color:var(--muted);margin:0">影像项目最常见的成本不是拍摄费用，而是方向反复。大成影视习惯在开机之前把三件事说清楚：这支片子给谁看、看完希望对方做什么、以及在多长时间内完成表达。</p>
+          <ul class="fill-list">
+            <li>每个项目配备主创、制片与后期对接人，责任清晰，减少层层转述。</li>
+            <li>审片节点设置为三次，每次给出明确修改清单，不做无限期调整。</li>
+            <li>交付同时提供横版、竖版与图文截帧，方便不同渠道复用。</li>
+            <li>项目结束后整理素材与工程文件，为下一年度拍摄保留可延续的视觉资产。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="insight">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">行业观察</span>
+        <h2>影像需求正在发生的变化</h2>
+        <p>内容形态在变，但判断标准没有变：是否讲清楚、是否可被记住、是否经得起反复观看。</p>
+      </div>
+      <div class="grid g2">
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=1200&q=80" alt="影棚内的拍摄灯光与反光板布置，用于产品广告片拍摄" loading="lazy"></div>
+          <div class="body">
+            <div class="tag-row"><span class="tag">趋势</span><span class="tag">多尺寸交付</span></div>
+            <h3>一次拍摄，多尺寸交付成为标配</h3>
+            <p>横屏用于官网与会议大屏，竖屏用于社交平台，方版用于信息流广告。大成影视在分镜阶段就为不同比例预留构图空间，避免后期裁切造成主体缺失，让同一支宣传片在不同渠道都保持完整观感。</p>
+            <div class="meta"><span>2026 年观察</span><span class="dot"></span><span>适配多平台</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1504624720567-7f1f4f0a0d1f?auto=format&fit=crop&w=1200&q=80" alt="制片团队在会议室讨论分镜脚本与拍摄日程表" loading="lazy"></div>
+          <div class="body">
+            <div class="tag-row"><span class="tag">方法</span><span class="tag">策划前置</span></div>
+            <h3>策划前置，比后期加特效更有效</h3>
+            <p>很多品牌希望用特效补足画面表达，但真正提升可信度的是前期对场景与人物的选择。大成影视把策划放在预算分配的第一位，先确认“拍什么”再决定“怎么拍”，往往能用更短的周期得到更稳定的成片。</p>
+            <div class="meta"><span>方法论</span><span class="dot"></span><span>先策划再执行</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">常见问题</span>
+        <h2>关于合作与交付的若干疑问</h2>
+        <p>如果下面的问题没有覆盖你的情况，可以直接在页面底部的表单里留言，我们会在工作日内回复。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>企业宣传片一般需要准备哪些资料？</summary>
+          <p>基础资料包括企业介绍、主要产品或服务说明、可用的场地与人员安排。若已有过往影像素材、品牌视觉规范或年度传播计划，也建议一并提供。资料越完整，创意提案的准确度越高，前期沟通轮次也会明显减少。</p>
+        </details>
+        <details>
+          <summary>拍摄周期可以压缩吗？</summary>
+          <p>可以，但需要提前确认压缩来源。若只是交付时间紧张，可调整审片节奏；若拍摄窗口本身有限，则建议改为轻量拍摄方案，减少场景数量、集中拍摄。大成影视会根据实际使用时间倒推排期，尽量避免临时赶工影响成片质量。</p>
+        </details>
+        <details>
+          <summary>成片可以修改几次？</summary>
+          <p>常规合作包含三轮修改：粗剪结构确认、成片精剪确认与最终校色字幕确认。每轮修改建议集中提出，我们会整理成清单逐条处理。超出约定范围的调整会提前评估工期与费用，并书面确认后再执行。</p>
+        </details>
+        <details>
+          <summary>素材与工程文件可以交付吗？</summary>
+          <p>可以。大成影视在项目结束后统一整理原始素材、成片工程与字幕文件，按约定方式交付。对于需要长期维护素材库的品牌，我们会同步建立命名规范与目录结构，方便后续调取与二次剪辑。</p>
+        </details>
+        <details>
+          <summary>不同城市的项目如何协作？</summary>
+          <p>大成影视以华东地区为主要服务范围，同时支持跨城市拍摄。异地项目会提前安排勘景与设备清单确认，并通过线上审片会议同步进度。若客户已有本地对接人，也可采用联合执行的方式开展。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="contact">
+        <div>
+          <h2>预约一次影像方案沟通</h2>
+          <p>告诉我们你的行业、使用场合与大致时间，大成影视会给出方向建议、拍摄方式与预算区间，先沟通清楚再决定是否合作。</p>
+          <ul class="info">
+            <li><b>服务区域：</b>华东地区为主，支持全国异地拍摄</li>
+            <li><b>咨询电话：</b>0571-8888 6666</li>
+            <li><b>工作时间：</b>周一至周六 09:00–19:00</li>
+            <li><b>办公地址：</b>杭州市滨江区创意产业园映像楼 5 层</li>
+          </ul>
+        </div>
+        <form class="form" id="contactForm" novalidate>
+          <label for="cname" style="font-size:.88rem;color:#d6ebf7">称呼</label>
+          <input id="cname" name="cname" type="text" placeholder="怎么称呼你" autocomplete="name">
+          <label for="cphone" style="font-size:.88rem;color:#d6ebf7">联系方式</label>
+          <input id="cphone" name="cphone" type="text" placeholder="手机号或微信同号" autocomplete="tel">
+          <label for="cneed" style="font-size:.88rem;color:#d6ebf7">需求简述</label>
+          <textarea id="cneed" name="cneed" rows="3" placeholder="例如：新品上市需要一支 30 秒广告片，计划下月拍摄"></textarea>
+          <button class="btn btn-primary" type="submit">提交需求</button>
+          <span class="note" style="color:#b8d8ea">提交后信息仅用于本次业务沟通，不会用于其他用途。当前页面为展示示例，未连接真实数据接口。</span>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="fgrid">
+      <div>
+        <h4>大成影视</h4>
+        <p class="note">大成影视专注企业宣传片、品牌广告片与短视频制作，提供策划、拍摄、后期调色与多版本交付的一体化影像服务，让品牌表达更清晰、更耐看。</p>
+      </div>
+      <div>
+        <h4>业务方向</h4>
+        <ul>
+          <li><a href="#services">企业宣传片制作</a></li>
+          <li><a href="#services">品牌广告片拍摄</a></li>
+          <li><a href="#services">短视频素材库</a></li>
+          <li><a href="#services">纪录片与访谈</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>了解我们</h4>
+        <ul>
+          <li><a href="#works">代表作品</a></li>
+          <li><a href="#process">制作流程</a></li>
+          <li><a href="#insight">行业观察</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系</h4>
+        <ul>
+          <li>电话：0571-8888 6666</li>
+          <li>地址：杭州滨江创意产业园</li>
+          <li><a href="#contact">预约方案沟通</a></li>
+          <li>更新时间：2026-12-03</li>
+        </ul>
+      </div>
+    </div>
+    <div class="fbot">
+      <span>© 2026 大成影视 · 品牌影像服务机构</span>
+      <span>用影像记录真实，用结构讲清价值</span>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button id="top" type="button" aria-label="回到页面顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('mainnav');
+  if(burger && nav){
+    burger.addEventListener('click', function(){
+      var open = nav.classList.toggle('open');
+      burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+      burger.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+    });
+    nav.addEventListener('click', function(e){
+      if(e.target.tagName === 'A' && window.innerWidth <= 768){
+        nav.classList.remove('open');
+        burger.setAttribute('aria-expanded','false');
+      }
+    });
+  }
+
+  /* 作品筛选 + 搜索 */
+  var grid = document.getElementById('workGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#filters .chip'));
+  var qInput = document.getElementById('q');
+  var resetBtn = document.getElementById('resetBtn');
+  var countNote = document.getElementById('countNote');
+  var emptyBox = document.getElementById('empty');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var kw = (qInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = (card.getAttribute('data-tags') || '').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var matchTag = activeFilter === 'all' || tags.indexOf(activeFilter.toLowerCase()) > -1;
+      var matchKw = kw === '' || tags.indexOf(kw) > -1 || text.indexOf(kw) > -1;
+      var show = matchTag && matchKw;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    countNote.textContent = '共 ' + visible + ' 个项目';
+    emptyBox.style.display = visible ? 'none' : 'block';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      activeFilter = chip.getAttribute('data-f');
+      chips.forEach(function(c){ c.setAttribute('aria-pressed', c === chip ? 'true' : 'false'); });
+      applyFilter();
+    });
+  });
+
+  qInput.addEventListener('input', applyFilter);
+
+  resetBtn.addEventListener('click', function(){
+    qInput.value = '';
+    activeFilter = 'all';
+    chips.forEach(function(c){ c.setAttribute('aria-pressed', c.getAttribute('data-f') === 'all' ? 'true' : 'false'); });
+    applyFilter();
+    toast('已重置筛选条件');
+  });
+
+  applyFilter();
+
+  /* 点赞 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeNum = document.getElementById('likeNum');
+  var baseLike = parseInt(likeNum.textContent, 10) || 0;
+  likeBtn.addEventListener('click', function(){
+    var on = likeBtn.classList.toggle('on');
+    likeBtn.setAttribute('aria-pressed', on ? 'true' : 'false');
+    likeNum.textContent = on ? (baseLike + 1) : baseLike;
+    likeBtn.querySelector('.ic').textContent = on ? '♥' : '♡';
+    likeBtn.querySelector('.txt').textContent = on ? '已喜欢' : '喜欢';
+    toast(on ? '感谢喜欢，已记录本次点赞' : '已取消点赞');
+  });
+
+  /* 收藏 */
+  var favBtn = document.getElementById('favBtn');
+  favBtn.addEventListener('click', function(){
+    var on = favBtn.classList.toggle('on');
+    favBtn.setAttribute('aria-pressed', on ? 'true' : 'false');
+    favBtn.querySelector('.ic').textContent = on ? '★' : '☆';
+    favBtn.querySelector('.txt').textContent = on ? '已收藏作品集' : '收藏作品集';
+    toast(on ? '已加入收藏，稍后可再查看' : '已取消收藏');
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){
+      copyBtn.classList.add('on');
+      copyBtn.querySelector('.txt').textContent = '链接已复制';
+      toast('本页链接已复制到剪贴板');
+      setTimeout(function(){
+        copyBtn.classList.remove('on');
+        copyBtn.querySelector('.txt').textContent = '复制本页链接';
+      }, 2000);
+    }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){
+        toast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url; ta.style.position='fixed'; ta.style.opacity='0';
+      document.body.appendChild(ta); ta.select();
+      try { document.execCommand('copy'); done(); } catch(e){ toast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 分享提示 */
+  var shareBtn = document.getElementById('shareBtn');
+  shareBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.share){
+      navigator.share({ title:'大成影视 · 品牌影像服务', text:'大成影视企业宣传片与品牌广告片制作', url:url })
+        .then(function(){ toast('分享已发送'); })
+        .catch(function(){ toast('可复制链接分享给同事：' + url.slice(0, 32) + '…'); });
+    } else {
+      shareBtn.classList.add('on');
+      shareBtn.querySelector('.txt').textContent = '已生成分享提示';
+      toast('复制地址栏链接即可分享给同事');
+      setTimeout(function(){
+        shareBtn.classList.remove('on');
+        shareBtn.querySelector('.txt').textContent = '分享给同事';
+      }, 2000);
+    }
+  });
+
+  /* 表单反馈 */
+  var form = document.getElementById('contactForm');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('cname').value.trim();
+    var phone = document.getElementById('cphone').value.trim();
+    var need = document.getElementById('cneed').value.trim();
+    if(!name){ toast('请先填写称呼'); document.getElementById('cname').focus(); return; }
+    if(!phone){ toast('请填写手机号或微信'); document.getElementById('cphone').focus(); return; }
+    if(need.length < 5){ toast('请简单描述一下拍摄需求'); document.getElementById('cneed').focus(); return; }
+    toast('已收到，' + name + '，我们会在工作日内联系你');
+    form.reset();
+  });
+
+  /* 回到顶部 */
+  var topBtn = document.getElementById('top');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ topBtn.classList.add('show'); }
+    else { topBtn.classList.remove('show'); }
+  }, { passive:true });
+  topBtn.addEventListener('click', function(){
+    window.scrollTo({ top:0, behavior:'smooth' });
+  });
+
+  /* 导航当前区域高亮 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('#mainnav a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){
+            var isCur = a.getAttribute('href') === '#' + en.target.id;
+            a.style.background = isCur ? '#e8f3fa' : '';
+            a.style.color = isCur ? 'var(--brand)' : '';
+          });
+        }
+      });
+    }, { rootMargin:'-45% 0px -50% 0px' });
+    sections.forEach(function(s){ if(s) io.observe(s); });
+  }
+})();
+</script>
+</body>
+</html>
